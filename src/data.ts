@@ -43,34 +43,44 @@ export const projects = [
   {
     "title": "QuantResearch AI",
     "category": "Quantitative finance",
-    "description": "Built a systematic equity research framework for factor engineering, statistical validation, predictive financial modelling and out-of-sample evaluation.",
+    "description": "Developed a systematic equity research platform combining factor engineering, financial machine learning, frozen champion-challenger model monitoring, prospective forecast registration, risk-constrained portfolio optimization and an interactive stock research explorer covering 240 Indian equities.",
     "stack": [
       "Python",
+      "DuckDB",
       "Financial ML",
-      "Time Series",
       "Factor Research",
-      "Backtesting"
+      "Time Series",
+      "Backtesting",
+      "Risk Optimization"
     ],
     "evidence": [
       {
-        "value": "50",
-        "label": "Equities researched"
+        "value": "240",
+        "label": "Equity research universe"
       },
       {
-        "value": "159",
-        "label": "Eligible research features"
+        "value": "239/240",
+        "label": "Market data coverage · 22 Dec 2026"
       },
       {
-        "value": "0.0814",
-        "label": "60-day baseline validation Rank IC"
+        "value": "234",
+        "label": "Valid research forecasts · 22 Dec 2026"
+      },
+      {
+        "value": "20",
+        "label": "Current forecast horizon (trading sessions)"
+      },
+      {
+        "value": "47",
+        "label": "Securities in indicative research allocation"
       },
       {
         "value": "603/603",
-        "label": "Tests passed at documented checkpoint"
+        "label": "Tests passed at earlier documented checkpoint"
       }
     ],
-    "application": "Applicable to financial research automation, investment-data analysis and quantitative model validation.",
-    "status": "Ongoing research",
+    "application": "Applicable to systematic financial research, equity screening, financial data engineering, model validation and portfolio risk research. Research-only forecasts; prospective returns are not yet verified. No real-money execution.",
+    "status": "Interactive research dashboard · Ongoing validation",
     "link": "https://mynk724.github.io/QuantResearch-AI/"
   },
   {
