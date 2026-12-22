@@ -141,3 +141,259 @@ button:focus-visible {
     outline-offset: 4px;
 }
 
+
+
+/* PORTFOLIO V2 EVIDENCE */
+
+.project-evidence {
+    display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 16px 0 20px;
+}
+
+.evidence-item {
+    background: #101820;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 14px;
+    min-width: 0;
+}
+
+.evidence-item strong {
+    display: block;
+    font-size: 23px;
+    color: var(--accent);
+    line-height: 1.25;
+    letter-spacing: -.035em;
+}
+
+.evidence-item span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 5px;
+}
+
+.project-application {
+    margin-bottom: 15px;
+}
+
+.project-application small {
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: .1em;
+}
+
+.project-application p {
+    font-size: 14px;
+    margin: 5px 0 8px;
+}
+
+.service-deliverables {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0 22px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.service-deliverables li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 9px;
+}
+
+.service-deliverables li::before {
+    content: "✓";
+    color: var(--accent);
+    position: absolute;
+    left: 0;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.skills-grid article {
+    background: #17232c;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.skills-grid h3 {
+    font-size: 20px;
+}
+
+.skills-grid .tags span {
+    font-size: 13px;
+}
+
+@media (max-width: 720px) {
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .evidence-item {
+        padding: 12px;
+    }
+
+    .evidence-item strong {
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .project-evidence {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* PORTFOLIO V2 PROJECT VISUALS */
+.project-visual {
+    margin-bottom: 20px;
+}
+.project-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 7px;
+    border: 1px solid var(--line);
+}
+.visual-caption {
+    color: var(--muted);
+    font-size: 11px !important;
+    line-height: 1.5;
+    margin: 10px 0 0;
+}
+.architecture-panel {
+    background: #101820;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+.architecture-heading {
+    font-size: 10px;
+    color: var(--accent);
+    letter-spacing: .1em;
+    margin-bottom: 14px;
+}
+.architecture-node {
+    background: #17232c;
+    border: 1px solid var(--line);
+    padding: 9px;
+    border-radius: 5px;
+    font-size: 12px;
+    text-align: center;
+    color: var(--accent);
+}
+.architecture-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+}
+.architecture-arrow {
+    text-align: center;
+    color: var(--accent);
+    font-size: 15px;
+    line-height: 1.5;
+}
+.architecture-success,
+.architecture-escalation {
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+.architecture-success {
+    background: #173e35;
+    color: #79d9b7;
+}
+.architecture-escalation {
+    background: #42351c;
+    color: #e7b756;
+}
+.architecture-row small {
+    display: block;
+    font-size: 9px;
+    margin-bottom: 5px;
+}
+@media (max-width: 420px) {
+    .architecture-panel {
+        padding: 12px;
+    }
+    .architecture-node {
+        font-size: 11px;
+    }
+}
+
+/* CAREER POSITIONING UPGRADE */
+.about-detailed {
+    grid-template-columns: minmax(0, 1fr)
+        minmax(0, 1.6fr);
+    align-items: start;
+}
+.about-summary {
+    color: var(--accent) !important;
+    font-size: 18px;
+    max-width: 300px;
+}
+.about-biography p {
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 18px;
+}
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+.education-card {
+    background: #17232c;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 26px;
+}
+.education-status {
+    color: var(--accent);
+    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+.education-card p {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+.hero .role {
+    font-size: clamp(19px, 2.5vw, 25px);
+    line-height: 1.5;
+}
+.hero-side .signal {
+    align-items: flex-start;
+    line-height: 1.5;
+}
+.hero-side .dot {
+    flex-shrink: 0;
+    margin-top: 6px;
+}
+@media (max-width: 720px) {
+    .about-detailed {
+        grid-template-columns: 1fr;
+    }
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+    .about-biography p {
+        font-size: 15px;
+    }
+}

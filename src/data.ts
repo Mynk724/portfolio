@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Mayank Gupta',
-  role: 'AI Developer & Quantitative Researcher',
+  role: "Data Science | AI & Machine Learning | Financial Analytics",
   education: 'M.Sc. Data Science · NMIMS',
   location: 'Mumbai, India',
   github: 'https://github.com/Mynk724',
@@ -9,16 +9,223 @@ export const profile = {
   resume: '',
 };
 export const projects = [
-  { title: 'QuantResearch AI', category: 'Quantitative finance', description: 'Systematic equity research, factor evaluation and statistical validation.', stack: ['Python','Financial ML','Backtesting'], status: 'Ongoing research', link: 'https://mynk724.github.io/QuantResearch-AI/' },
-  { title: 'SupportFlow AI', category: 'Generative AI', description: 'Six specialized agents for e-commerce support, knowledge retrieval, quality assurance and escalation.', stack: ['LangGraph','RAG','FastAPI'], status: 'Development completed', link: 'https://github.com/Mynk724/SupportFlow-AI' },
-  { title: 'India Recession Predictor', category: 'Quantitative finance', description: 'Macroeconomic risk modelling combining machine learning and financial NLP.', stack: ['Random Forest','FinBERT','RAG'], status: 'Project', link: '' },
-  { title: 'Financial Sentiment Analysis', category: 'Generative AI', description: 'Financial text classification using traditional NLP and transformer models.', stack: ['FinBERT','Python','NLP'], status: 'Project', link: 'https://github.com/Mynk724/financial-news-sentimental-analysis' },
-  { title: 'Bankruptcy Early Warning', category: 'Machine learning', description: 'Predictive modelling of corporate financial distress.', stack: ['XGBoost','Random Forest','Python'], status: 'Project', link: '' },
-  { title: 'Hybrid Fraud Detection', category: 'Machine learning', description: 'Unsupervised detection of anomalous transactions.', stack: ['Autoencoder','Isolation Forest'], status: 'Project', link: '' }
+  {
+    "title": "SupportFlow AI",
+    "category": "Generative AI",
+    "description": "Designed a multi-agent customer support system for e-commerce businesses that retrieves company policies, investigates order issues, evaluates proposed resolutions and escalates unresolved cases.",
+    "stack": [
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "RAG",
+      "ChromaDB",
+      "FastAPI",
+      "React"
+    ],
+    "evidence": [
+      {
+        "value": "6",
+        "label": "Specialized agents"
+      },
+      {
+        "value": "RAG",
+        "label": "Knowledge retrieval"
+      },
+      {
+        "value": "HITL",
+        "label": "Human escalation"
+      }
+    ],
+    "application": "Applicable to customer support automation, internal knowledge assistants and policy-based business workflows.",
+    "status": "Development completed",
+    "link": "https://github.com/Mynk724/SupportFlow-AI"
+  },
+  {
+    "title": "QuantResearch AI",
+    "category": "Quantitative finance",
+    "description": "Built a systematic equity research framework for factor engineering, statistical validation, predictive financial modelling and out-of-sample evaluation.",
+    "stack": [
+      "Python",
+      "Financial ML",
+      "Time Series",
+      "Factor Research",
+      "Backtesting"
+    ],
+    "evidence": [
+      {
+        "value": "50",
+        "label": "Equities researched"
+      },
+      {
+        "value": "159",
+        "label": "Eligible research features"
+      },
+      {
+        "value": "0.0814",
+        "label": "60-day baseline validation Rank IC"
+      },
+      {
+        "value": "603/603",
+        "label": "Tests passed at documented checkpoint"
+      }
+    ],
+    "application": "Applicable to financial research automation, investment-data analysis and quantitative model validation.",
+    "status": "Ongoing research",
+    "link": "https://mynk724.github.io/QuantResearch-AI/"
+  },
+  {
+    "title": "Financial Sentiment Analysis",
+    "category": "Machine learning",
+    "description": "Developed a financial text classification pipeline comparing statistical NLP methods with domain-specific transformer models for financial sentiment classification.",
+    "stack": [
+      "Python",
+      "FinBERT",
+      "Transformers",
+      "TF-IDF",
+      "NLP"
+    ],
+    "evidence": [
+      {
+        "value": "87.71%",
+        "label": "FinBERT evaluation accuracy"
+      },
+      {
+        "value": "0.8683",
+        "label": "Macro F1 score"
+      },
+      {
+        "value": "968",
+        "label": "Evaluation samples"
+      }
+    ],
+    "application": "Applicable to financial news analytics, document classification and sentiment monitoring.",
+    "status": "Research project",
+    "link": "https://github.com/Mynk724/financial-news-sentimental-analysis"
+  },
+  {
+    "title": "India Recession Predictor",
+    "category": "Quantitative finance",
+    "description": "Developed a macroeconomic risk research system combining economic indicators, financial NLP and retrieval-augmented AI agents.",
+    "stack": [
+      "Python",
+      "Random Forest",
+      "FinBERT",
+      "FAISS",
+      "RAG",
+      "Flask",
+      "PostgreSQL"
+    ],
+    "evidence": [
+      {
+        "value": "314",
+        "label": "Monthly observations"
+      },
+      {
+        "value": "52",
+        "label": "Dataset features"
+      },
+      {
+        "value": "5",
+        "label": "Specialist RAG agents"
+      }
+    ],
+    "application": "Applicable to economic research, financial document analysis and macroeconomic monitoring.",
+    "status": "Research project",
+    "link": ""
+  },
+  {
+    "title": "Bankruptcy Early Warning System",
+    "category": "Machine learning",
+    "description": "Developed predictive models to identify corporate financial distress using imbalanced classification techniques and threshold-based evaluation.",
+    "stack": [
+      "Python",
+      "XGBoost",
+      "Random Forest",
+      "Logistic Regression"
+    ],
+    "evidence": [
+      {
+        "value": "0.9365",
+        "label": "Random Forest out-of-fold ROC-AUC"
+      },
+      {
+        "value": "0.4167",
+        "label": "XGBoost out-of-fold PR-AUC"
+      }
+    ],
+    "application": "Applicable to credit-risk research, financial screening and predictive analytics.",
+    "status": "Research project",
+    "link": ""
+  },
+  {
+    "title": "Hybrid Fraud Detection",
+    "category": "Machine learning",
+    "description": "Developed an unsupervised anomaly detection framework combining autoencoder reconstruction errors and Isolation Forest methods to identify transactions requiring investigation.",
+    "stack": [
+      "Python",
+      "Autoencoder",
+      "Isolation Forest",
+      "Anomaly Detection"
+    ],
+    "evidence": [
+      {
+        "value": "2,512",
+        "label": "Transactions analysed"
+      },
+      {
+        "value": "126",
+        "label": "Observations flagged for review"
+      },
+      {
+        "value": "95th",
+        "label": "Percentile anomaly threshold"
+      }
+    ],
+    "application": "Applicable to transaction monitoring, anomaly investigation and risk analytics.",
+    "status": "Research project",
+    "link": ""
+  }
 ];
+
 export const services = [
-  { title: 'AI agents & automation', description: 'Workflow automation, agent orchestration and human escalation.' },
-  { title: 'RAG & knowledge assistants', description: 'Document retrieval and context-aware business chatbots.' },
-  { title: 'Python & API integration', description: 'Data processing, reporting and repeatable automation.' },
-  { title: 'Financial analytics & ML', description: 'Research pipelines, predictive modelling and analytical dashboards.' },
+  {
+    "title": "AI Agents & Business Automation",
+    "description": "Automate repetitive business processes with custom AI agents and structured workflows.",
+    "deliverables": [
+      "Custom AI agent workflows",
+      "API and business-system integrations",
+      "Quality assurance and escalation logic",
+      "Technical documentation"
+    ]
+  },
+  {
+    "title": "Custom RAG Chatbots & Knowledge Assistants",
+    "description": "Build AI assistants that answer questions using your own business documents and knowledge base.",
+    "deliverables": [
+      "Document ingestion and processing",
+      "Vector database and retrieval pipeline",
+      "Context-aware chatbot",
+      "Retrieval and response evaluation"
+    ]
+  },
+  {
+    "title": "Python Automation & API Integration",
+    "description": "Reduce repetitive manual work through reliable Python scripts and data workflows.",
+    "deliverables": [
+      "Data extraction and transformation",
+      "API integration",
+      "Automated reporting",
+      "Reusable Python scripts"
+    ]
+  },
+  {
+    "title": "Financial Analytics & Machine Learning",
+    "description": "Transform financial and business datasets into research insights and predictive models.",
+    "deliverables": [
+      "Data analysis and visualization",
+      "Predictive model development",
+      "Statistical model evaluation",
+      "Research documentation"
+    ]
+  }
 ];
