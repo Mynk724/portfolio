@@ -18,7 +18,7 @@ function App() {
   const categories = ['All', ...new Set(projects.map(p => p.category))];
   return <>
     <a className="skip-link" href="#home">Skip to main content</a>
-    <header className="header"><div className="shell nav"><a className="mark" href="#home" aria-label="Mayank Gupta home">MG<span>.</span></a><nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+    <header className="header"><div className="shell nav"><a className="mark" href="#home" aria-label="Mayank Gupta home">MG<span>.</span></a><nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#research">Research</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
     <main id="home" className="shell">
       <section className="hero"><div><p className="eyebrow">M.Sc. Data Science · NMIMS</p><h1>Mayank Gupta<span>.</span></h1><p className="role">{profile.role}</p><p className="intro">M.Sc. Data Science student with hands-on experience in developing intelligent systems, machine learning models, financial research frameworks and data-driven applications.</p><div className="actions"><a className="primary" href="#contact">Get in touch</a><a className="secondary" href="#projects">Explore my work ↗</a>
         <a
@@ -118,6 +118,25 @@ function App() {
   <p>{p.application}</p>
 </div>
 <div className="tags">{p.stack.map(s=><span key={s}>{s}</span>)}</div><div className="project-end"><small>{p.status}</small>{p.link&&<a href={p.link} target="_blank" rel="noreferrer">View project ↗</a>}</div></article>)}</div></section>
+      <section id="research" aria-labelledby="research-heading">
+        <p className="eyebrow">Independent research</p>
+        <h2 id="research-heading">Research &amp; Working Papers</h2>
+        <article className="project">
+          <div className="project-top"><span>Working paper · Submitted to SSRN · December 2026</span></div>
+          <h3>Financial NLP and Trading Delivery Information in Indian Equity Ranking</h3>
+          <p><em>An Exploratory Empirical Study of Predictive Value, Model Robustness and Data Integrity</em></p>
+          <p>Mayank Gupta · Independent Researcher · SSRN Abstract ID: 7856419</p>
+          <div className="project-evidence">
+            <div className="evidence-item"><strong>676</strong><span>Development walk-forward evaluation dates</span></div>
+            <div className="evidence-item"><strong>377</strong><span>Historical matched evaluation dates</span></div>
+            <div className="evidence-item"><strong>14</strong><span>Additional comparative hypotheses</span></div>
+          </div>
+          <p>Investigated the incremental predictive value of financial announcement sentiment and trading delivery information using controlled ablations, comparative machine learning benchmarks, purged walk-forward evaluation, Newey–West HAC inference, block bootstrapping and Holm correction.</p>
+          <p>Historical improvements were not consistently statistically supported across periods. The study documents data integrity and model robustness limitations; independent holdout confirmation remains pending.</p>
+          <div className="tags"><span>Python</span><span>Financial NLP</span><span>Machine Learning</span><span>Quantitative Finance</span><span>Econometrics</span></div>
+          <div className="project-end"><small>Submitted · Awaiting SSRN screening · Not peer-reviewed</small><a href="https://mynk724.github.io/QuantResearch-AI/" target="_blank" rel="noreferrer">Research dashboard ↗</a><a href="https://github.com/Mynk724/QuantResearch-AI" target="_blank" rel="noreferrer">GitHub repository ↗</a></div>
+        </article>
+      </section>
       <section id="services"><p className="eyebrow">Capabilities &amp; Services</p><h2>How I can contribute</h2><div className="service-grid">{services.map(s=><article key={s.title}><h3>{s.title}</h3>
 <p>{s.description}</p>
 
