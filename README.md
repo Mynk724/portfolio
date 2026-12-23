@@ -75,3 +75,20 @@ Risk Optimization.
 - [GitHub Repository](https://github.com/Mynk724/QuantResearch-AI)
 
 ![QuantResearch AI Research Explorer](docs/assets/projects/quantresearch.webp)
+
+
+## Research & Working Papers
+
+### Financial NLP and Trading Delivery Information in Indian Equity Ranking
+
+*An Exploratory Empirical Study of Predictive Value, Model Robustness and Data Integrity*
+
+**Author:** Mayank Gupta — Independent Researcher  
+**Status:** Submitted to SSRN, December 2026; awaiting screening; not peer-reviewed.  
+**Abstract ID:** 7856419
+
+- 676 development walk-forward evaluation dates and 377 historical matched evaluation dates.
+- Controlled ablations, comparative machine learning benchmarks, Newey–West HAC inference, block bootstrapping and Holm multiple-testing correction.
+- Historical predictive improvements were not consistently statistically supported across periods. Independent holdout confirmation remains pending.
+
+[Research dashboard](https://mynk724.github.io/QuantResearch-AI/) · [Research repository](https://github.com/Mynk724/QuantResearch-AI)
