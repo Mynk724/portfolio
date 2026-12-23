@@ -397,3 +397,21 @@ button:focus-visible {
         font-size: 15px;
     }
 }
+
+
+/* Freelance and research positioning */
+.section-intro{max-width:720px;color:var(--muted);margin:-12px 0 26px}
+.service-links{display:flex;flex-direction:column;gap:12px;margin-top:auto;align-items:flex-start}
+.service-links a{margin:0;text-decoration:underline;text-underline-offset:3px}
+.paper-card{background:#17232c;border:1px solid var(--line);border-radius:8px;padding:32px;max-width:920px}
+.paper-card h3{font-size:clamp(24px,3.4vw,36px);max-width:760px;margin-bottom:10px}
+.paper-card p{color:var(--muted);max-width:780px}
+.paper-card .paper-status{font-size:13px;color:var(--accent);font-weight:650}
+.paper-subtitle{font-style:italic}
+.paper-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+.paper-evidence div{padding:16px;background:#101820;border:1px solid var(--line);border-radius:6px}
+.paper-evidence strong{display:block;color:var(--accent);font-size:26px;font-variant-numeric:tabular-nums}
+.paper-evidence span{display:block;color:var(--muted);font-size:13px;line-height:1.4}
+.paper-card .paper-notice{border-left:3px solid #e7b756;padding-left:14px;color:#d9e2e6;font-size:14px}
+@media(max-width:720px){.nav{gap:10px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}.paper-card{padding:20px}.paper-evidence{grid-template-columns:1fr}section{scroll-margin-top:100px}}
+@media(max-width:380px){nav{width:100%;justify-content:flex-start}.nav{gap:4px}}

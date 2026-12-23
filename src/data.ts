@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Mayank Gupta',
-  role: "Data Science | AI & Machine Learning | Financial Analytics",
+  role: "AI Automation · Machine Learning · Quantitative Research",
   education: 'M.Sc. Data Science · NMIMS',
   location: 'Mumbai, India',
   github: 'https://github.com/Mynk724',
@@ -34,10 +34,12 @@ export const projects = [
       {
         "value": "HITL",
         "label": "Human escalation"
-      }
+      },
+      { "value": "41/41", "label": "Backend regression assertions (development tests)" },
+      { "value": "5/5", "label": "Browser chat scenarios (development tests)" }
     ],
     "application": "Applicable to customer support automation, internal knowledge assistants and policy-based business workflows.",
-    "status": "Development completed",
+    "status": "Development tested · Cloud deployment not verified",
     "link": "https://github.com/Mynk724/SupportFlow-AI"
   },
   {
@@ -72,14 +74,14 @@ export const projects = [
       },
       {
         "value": "47",
-        "label": "Securities in indicative research allocation"
+        "label": "Optimizer candidates · 22 Dec 2026"
       },
       {
         "value": "603/603",
-        "label": "Tests passed at earlier documented checkpoint"
+        "label": "Tests passed · earlier 50-equity checkpoint"
       }
     ],
-    "application": "Applicable to systematic financial research, equity screening, financial data engineering, model validation and portfolio risk research. Research-only forecasts; prospective returns are not yet verified. No real-money execution.",
+    "application": "Applicable to systematic financial research, equity screening, financial data engineering, model validation and portfolio risk research. V1 remains the incumbent; V2 is shadow-only. Prospective returns are not verified, and no real-money trades have been executed. The backend is refreshed manually.",
     "status": "Interactive research dashboard · Ongoing validation",
     "link": "https://mynk724.github.io/QuantResearch-AI/"
   },
@@ -97,11 +99,11 @@ export const projects = [
     "evidence": [
       {
         "value": "87.71%",
-        "label": "FinBERT evaluation accuracy"
+        "label": "FinBERT evaluation accuracy (project-reported)"
       },
       {
         "value": "0.8683",
-        "label": "Macro F1 score"
+        "label": "Macro F1 score (project-reported)"
       },
       {
         "value": "968",
@@ -109,7 +111,7 @@ export const projects = [
       }
     ],
     "application": "Applicable to financial news analytics, document classification and sentiment monitoring.",
-    "status": "Research project",
+    "status": "Research experiment · Public notebook is incomplete",
     "link": "https://github.com/Mynk724/financial-news-sentimental-analysis"
   },
   {
@@ -200,6 +202,7 @@ export const projects = [
 export const services = [
   {
     "title": "AI Agents & Business Automation",
+    "url": "https://contra.com/s/gmZ6qYLM-custom-ai-agents-and-business-workflow-automation",
     "description": "Automate repetitive business processes with custom AI agents and structured workflows.",
     "deliverables": [
       "Custom AI agent workflows",
@@ -210,6 +213,7 @@ export const services = [
   },
   {
     "title": "Custom RAG Chatbots & Knowledge Assistants",
+    "url": "https://contra.com/s/bUO2mULq-custom-rag-chatbots-and-ai-knowledge-assistants",
     "description": "Build AI assistants that answer questions using your own business documents and knowledge base.",
     "deliverables": [
       "Document ingestion and processing",
@@ -220,6 +224,7 @@ export const services = [
   },
   {
     "title": "Python Automation & API Integration",
+    "url": "https://contra.com/s/UZWmQQLc-python-automation-data-processing-and-api-integration",
     "description": "Reduce repetitive manual work through reliable Python scripts and data workflows.",
     "deliverables": [
       "Data extraction and transformation",
@@ -239,3 +244,4 @@ export const services = [
     ]
   }
 ];
+

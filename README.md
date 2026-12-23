@@ -1,6 +1,6 @@
 # Mayank Gupta — Professional Portfolio
 
-M.Sc. Data Science Student | AI & Machine Learning | Financial Analytics
+M.Sc. Data Science Student | AI Automation | Machine Learning | Quantitative Research
 
 Professional portfolio showcasing AI automation, RAG systems,
 Python development, machine learning and financial analytics.
@@ -29,7 +29,7 @@ monitoring and risk-constrained portfolio optimization.
 | Eligible securities | 238 |
 | Valid research forecasts | 234 |
 | Current forecasting horizon | 20 trading sessions |
-| Securities in indicative research allocation | 47 |
+| Optimizer candidates (indicative research allocation) | 47 |
 | Historical reference scores | 228 |
 | Interactive searchable securities | 240 |
 
@@ -75,3 +75,20 @@ Risk Optimization.
 - [GitHub Repository](https://github.com/Mynk724/QuantResearch-AI)
 
 ![QuantResearch AI Research Explorer](docs/assets/projects/quantresearch.webp)
+
+
+## Freelance services
+
+Available for scoped remote collaborations from India.
+
+- [AI agents and automation](https://contra.com/s/gmZ6qYLM-custom-ai-agents-and-business-workflow-automation)
+- [RAG chatbots and knowledge assistants](https://contra.com/s/bUO2mULq-custom-rag-chatbots-and-ai-knowledge-assistants)
+- [Python automation and API integration](https://contra.com/s/UZWmQQLc-python-automation-data-processing-and-api-integration)
+
+## Research & Working Papers
+
+**Financial NLP and Trading Delivery Information in Indian Equity Ranking** — An Exploratory Empirical Study of Predictive Value, Model Robustness and Data Integrity. Mayank Gupta, independent researcher. Submitted to SSRN in December 2026. Abstract ID 7856419. [Public SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7856419) does not confirm public posting as of 23 December 2026; not a peer-reviewed publication. [Research evidence](https://github.com/Mynk724/QuantResearch-AI/tree/main/research_updates/quantresearch_v2).
+
+## Development
+
+Run `npm ci` and `npm run build` to type-check and generate the static Vite output with the `/portfolio/` base. Publish the generated `dist` assets to `docs/` (preserve `.nojekyll`).
