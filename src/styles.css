@@ -397,3 +397,9 @@ button:focus-visible {
         font-size: 15px;
     }
 }
+
+/* Research navigation: allow wrapping on narrow screens. */
+@media (max-width: 720px) {
+  .nav nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 4px; }
+}
+#research .project-top { margin-bottom: 14px; }
